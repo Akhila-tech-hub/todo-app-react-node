@@ -107,7 +107,7 @@ export default function App() {
 
         <div className="heading">
           <div>
-            <h1>My TODO App<span>.</span></h1>
+            <h1>My ToDo<span>.</span></h1>
             <p>Plan your day, one task at a time.</p>
           </div>
 
@@ -213,8 +213,8 @@ export default function App() {
 
         <footer>
           <span>
-            <i /> API connected through Node.js
-          </span>
+  <i /> Created  <span className="heart">♥</span> by Akhila
+</span>
           <span>React + Express</span>
         </footer>
       </section>
