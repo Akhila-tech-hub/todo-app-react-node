@@ -213,9 +213,9 @@ export default function App() {
 
         <footer>
           <span>
-  <i /> Created  <span className="heart">♥</span> by Akhila
-</span>
-          <span>React + Express</span>
+            <i /> Created <span className="heart">♥</span> by Akhila
+          </span>
+          <span>React + Express | Deployed with GitHub Actions</span>
         </footer>
       </section>
 
