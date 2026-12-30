@@ -8,7 +8,7 @@
 body {
   margin: 0;
   min-width: 320px;
-  background: linear-gradient(135deg, #eeeaff, #e5edff, #f5efff);
+  background: linear-gradient(135deg, #e0f7fa, #dff1ff, #edf8ff);
   color: #252943;
   font-family: 'DM Sans', sans-serif;
 }
@@ -323,6 +323,7 @@ footer i {
   0%, 100% {
     transform: scale(1);
   }
+
   50% {
     transform: scale(1.2);
   }
