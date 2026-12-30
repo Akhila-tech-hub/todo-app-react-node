@@ -107,7 +107,7 @@ export default function App() {
 
         <div className="heading">
           <div>
-            <h1>My ToDo<span>.</span></h1>
+            <h1>My Task Manager<span>.</span></h1>
             <p>Plan your day, one task at a time.</p>
           </div>
 
